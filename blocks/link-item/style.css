@@ -1,0 +1,73 @@
+/**
+ * Link Item block — frontend styles.
+ *
+ * @package Beplus\VisualMegaNav
+ */
+
+.beplus-vmn-link-item {
+	--beplus-vmn-link-item-gap: 0.5rem;
+	--beplus-vmn-link-item-badge-bg: var(--wp--preset--color--primary, #3858e9);
+	--beplus-vmn-link-item-badge-color: #fff;
+	--beplus-vmn-link-item-badge-muted-bg: #e5e7eb;
+	--beplus-vmn-link-item-badge-muted-color: #374151;
+	--beplus-vmn-link-item-description-color: #6b7280;
+	margin: 0 0 0.5rem;
+}
+
+.beplus-vmn-link-item__link {
+	display: inline-flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: var(--beplus-vmn-link-item-gap);
+	color: inherit;
+	text-decoration: none;
+	font-weight: 500;
+	line-height: 1.4;
+}
+
+.beplus-vmn-link-item__link:hover,
+.beplus-vmn-link-item__link:focus-visible {
+	text-decoration: underline;
+}
+
+.beplus-vmn-link-item__label--placeholder {
+	color: #9ca3af;
+	font-style: italic;
+}
+
+.beplus-vmn-link-item__badge {
+	display: inline-flex;
+	align-items: center;
+	padding: 0.125rem 0.5rem;
+	border-radius: 9999px;
+	font-size: 0.6875rem;
+	font-weight: 600;
+	line-height: 1.4;
+	letter-spacing: 0.02em;
+	text-transform: uppercase;
+	background: var(--beplus-vmn-link-item-badge-bg);
+	color: var(--beplus-vmn-link-item-badge-color);
+}
+
+.beplus-vmn-link-item--badge-accent .beplus-vmn-link-item__badge {
+	background: var(--wp--preset--color--vivid-red, #cf2e2e);
+	color: #fff;
+}
+
+.beplus-vmn-link-item--badge-muted .beplus-vmn-link-item__badge {
+	background: var(--beplus-vmn-link-item-badge-muted-bg);
+	color: var(--beplus-vmn-link-item-badge-muted-color);
+}
+
+.beplus-vmn-link-item--badge-outline .beplus-vmn-link-item__badge {
+	background: transparent;
+	color: inherit;
+	border: 1px solid currentcolor;
+}
+
+.beplus-vmn-link-item__description {
+	margin: 0.25rem 0 0;
+	font-size: 0.875rem;
+	line-height: 1.45;
+	color: var(--beplus-vmn-link-item-description-color);
+}

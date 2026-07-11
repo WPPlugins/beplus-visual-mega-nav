@@ -1,0 +1,39 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "beplus-visual-mega-nav/nav-menu-area",
+	"title": "Menu Area",
+	"category": "header",
+	"parent": [ "beplus-visual-mega-nav/beplus-navigation" ],
+	"icon": "list-view",
+	"description": "Renders a classic WordPress menu using the existing mega menu engine.",
+	"keywords": [ "menu", "navigation", "classic menu", "beplus" ],
+	"textdomain": "beplus-visual-mega-nav",
+	"attributes": {
+		"menuId": {
+			"type": "number",
+			"default": 0
+		}
+	},
+	"usesContext": [
+		"beplus-visual-mega-nav/instanceId"
+	],
+	"supports": {
+		"html": false,
+		"spacing": {
+			"padding": true
+		},
+		"typography": {
+      "fontSize": true,
+      "lineHeight": true,
+      "__experimentalFontFamily": true,
+      "__experimentalFontWeight": true,
+      "__experimentalFontStyle": true,
+      "__experimentalTextTransform": true,
+      "__experimentalLetterSpacing": true
+    }
+	},
+	"render": "file:./render.php",
+	"style": "file:./style.css",
+	"editorScript": "file:../../build/blocks.js"
+}
