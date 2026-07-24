@@ -100,7 +100,9 @@ final class MenuRenderer {
 			return true;
 		}
 
-		if ( ! empty( $args['menu'] ) && $this->menu_has_mega_items( (int) $args['menu'] ) ) {
+		$menu_id = $args['menu'] instanceof \WP_Term ? $args['menu']->term_id : (int) $args['menu'];
+
+		if ( ! empty( $args['menu'] ) && $this->menu_has_mega_items( $menu_id ) ) {
 			return true;
 		}
 
@@ -225,15 +227,17 @@ final class MenuRenderer {
 			'beplus-vmn-front',
 			BEPLUS_VISUAL_MEGA_NAV_URL . 'assets/js/frontend.js',
 			[],
-			BEPLUS_VISUAL_MEGA_NAV_VERSION,
+			(string) filemtime( BEPLUS_VISUAL_MEGA_NAV_DIR . 'assets/js/frontend.js' ),
 			true
 		);
+
+		$tabs_ver = (string) filemtime( BEPLUS_VISUAL_MEGA_NAV_DIR . 'assets/js/tabs.js' );
 
 		wp_enqueue_script(
 			'beplus-vmn-tabs',
 			BEPLUS_VISUAL_MEGA_NAV_URL . 'assets/js/tabs.js',
 			[],
-			BEPLUS_VISUAL_MEGA_NAV_VERSION,
+			$tabs_ver,
 			true
 		);
 	}
