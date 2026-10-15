@@ -48,6 +48,8 @@
 .beplus-vmn-mega-panel__inner {
 	margin: 0 auto;
 	box-sizing: border-box;
+	border-radius: inherit;
+	overflow: hidden;
 }
 
 /* Block content: prevent horizontal overflow in narrow viewports */
@@ -112,6 +114,7 @@
 		pointer-events: none !important;
 		transform: none !important;
 	}
+
 	/* stylelint-enable max-line-length */
 
 	/* Invisible bridge for pointer travel from link to panel */
@@ -444,11 +447,23 @@
 	.nextora-primary-nav-portal--open .nextora-primary-nav-portal__panel .nextora-header-menu > li.has-mega-menu > .beplus-vmn-toggle:focus-visible {
 		outline-color: var(--wp--preset--color--primary, currentColor);
 	}
+
 	/* stylelint-enable max-line-length */
 }
 
 /* ---------- Mega panel: Custom / Fixed Width ---------- */
 .beplus-vmn-mega-panel--custom .beplus-vmn-mega-panel__inner {
 	padding: 0;
+}
+
+/* ---------- Mega menu typography & color consistency ---------- */
+.beplus-vmn-mega-panel .nextora-box-icon--template-minimal .nextora-box-icon__description:not([class*="has-"]) {
+	color: var(--wp--preset--color--paragraph, currentColor);
+	font-weight: 400;
+}
+
+.beplus-vmn-mega-panel .nextora-box-icon--template-minimal .nextora-box-icon__title:not([class*="has-"]) {
+	color: var(--wp--preset--color--contrast, currentColor);
+	font-weight: 600;
 }
 
