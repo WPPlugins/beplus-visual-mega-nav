@@ -13,6 +13,7 @@ return array(
     'Beplus\\VisualMegaNav\\Core\\BlockContentSanitizer' => $baseDir . '/includes/Core/BlockContentSanitizer.php',
     'Beplus\\VisualMegaNav\\Core\\Bootstrap' => $baseDir . '/includes/Core/Bootstrap.php',
     'Beplus\\VisualMegaNav\\Core\\CssSanitizer' => $baseDir . '/includes/Core/CssSanitizer.php',
+    'Beplus\\VisualMegaNav\\Core\\KsesAllowlist' => $baseDir . '/includes/Core/KsesAllowlist.php',
     'Beplus\\VisualMegaNav\\Core\\MetaKeys' => $baseDir . '/includes/Core/MetaKeys.php',
     'Beplus\\VisualMegaNav\\Frontend\\MegaMenuPanelRenderer' => $baseDir . '/includes/Frontend/MegaMenuPanelRenderer.php',
     'Beplus\\VisualMegaNav\\Frontend\\MegaMenuWalker' => $baseDir . '/includes/Frontend/MegaMenuWalker.php',

@@ -28,6 +28,7 @@ class ComposerStaticInit52ee48699b691a2866c4ed382a7aac0d
         'Beplus\\VisualMegaNav\\Core\\BlockContentSanitizer' => __DIR__ . '/../..' . '/includes/Core/BlockContentSanitizer.php',
         'Beplus\\VisualMegaNav\\Core\\Bootstrap' => __DIR__ . '/../..' . '/includes/Core/Bootstrap.php',
         'Beplus\\VisualMegaNav\\Core\\CssSanitizer' => __DIR__ . '/../..' . '/includes/Core/CssSanitizer.php',
+        'Beplus\\VisualMegaNav\\Core\\KsesAllowlist' => __DIR__ . '/../..' . '/includes/Core/KsesAllowlist.php',
         'Beplus\\VisualMegaNav\\Core\\MetaKeys' => __DIR__ . '/../..' . '/includes/Core/MetaKeys.php',
         'Beplus\\VisualMegaNav\\Frontend\\MegaMenuPanelRenderer' => __DIR__ . '/../..' . '/includes/Frontend/MegaMenuPanelRenderer.php',
         'Beplus\\VisualMegaNav\\Frontend\\MegaMenuWalker' => __DIR__ . '/../..' . '/includes/Frontend/MegaMenuWalker.php',
